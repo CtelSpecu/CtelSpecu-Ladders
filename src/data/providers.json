@@ -19,9 +19,9 @@
     ],
     "features": [
       {
-        "icon": "fingerprint",
-        "title": "原生纯净 IP，风控友好",
-        "badge": "纯净IP"
+        "icon": "house",
+        "title": "家宽落地，原生纯净 IP",
+        "badge": "家宽"
       },
       {
         "icon": "gauge",
@@ -32,11 +32,6 @@
         "icon": "shield-check",
         "title": "长期在线，故障恢复快",
         "badge": "稳定"
-      },
-      {
-        "icon": "house",
-        "title": "家宽落地，流媒体更顺",
-        "badge": "家宽"
       }
     ],
     "badges": [
@@ -151,74 +146,253 @@
     "logo": "mikasa.svg"
   },
   {
-    "name": "CuteCloud",
-    "displayName": "CuteCloud 最萌の云",
-    "url": "https://www.cutecloud.net/#/register?code=WUHcCLFn",
+    "name": "CokeCloud",
+    "displayName": "𝘾𝙤𝙠𝙚𝘾𝙡𝙤𝙪𝙙 可乐云",
+    "url": "https://cokecloud.cyou/#/register?code=wvIsDmnG",
     "billing": [
       {
         "type": "monthly",
-        "label": "10/100G",
-        "price": 10,
-        "traffic": "100G"
+        "label": "9.9/300G",
+        "price": 9.9,
+        "traffic": "300G"
       },
       {
-        "type": "traffic",
-        "label": "66/300G",
-        "price": 66,
-        "traffic": "300G"
+        "type": "yearly",
+        "label": "206.9/年",
+        "price": 206.9,
+        "traffic": "100G/月"
       }
     ],
     "features": [
-      {
-        "icon": "fingerprint",
-        "title": "原生纯净 IP，风控友好",
-        "badge": "纯净IP"
-      },
       {
         "icon": "gauge",
         "title": "多线高速，晚高峰依旧稳",
         "badge": "高速"
       },
       {
-        "icon": "shield-check",
-        "title": "长期在线，故障恢复快",
-        "badge": "稳定"
+        "icon": "badge-percent",
+        "title": "同价位流量更多",
+        "badge": "性价比"
       },
       {
-        "icon": "cable",
-        "title": "直连入口，延迟更低",
-        "badge": "直连"
+        "icon": "server",
+        "title": "BGP 多线接入",
+        "badge": "BPG"
       }
     ],
     "badges": [
-      "纯净IP",
       "高速",
-      "稳定",
-      "直连",
+      "性价比高",
+      "BPG",
+      "大流量"
+    ],
+    "regions": [
+      "hk",
+      "sg",
+      "jp",
+      "us",
+      "kr",
+      "my",
+      "ph",
+      "id",
+      "tr",
+      "th",
+      "vn",
+      "au",
+      "in",
+      "gb"
+    ],
+    "logo": "cokecloud.png"
+  },
+  {
+    "name": "Mesl",
+    "displayName": "MESL",
+    "url": "https://getmesl.com/#/register?code=xEZbaIlI",
+    "billing": [
+      {
+        "type": "monthly",
+        "label": "50/200G",
+        "price": 50,
+        "traffic": "200G"
+      },
+      {
+        "type": "quarterly",
+        "label": "72/季",
+        "price": 72,
+        "traffic": "100G/月"
+      },
+      {
+        "type": "yearly",
+        "label": "155/年",
+        "price": 155,
+        "traffic": "50G/月"
+      }
+    ],
+    "features": [
+      {
+        "icon": "network",
+        "title": "170+ 全球节点，覆盖冷门地区",
+        "badge": "覆盖广"
+      },
+      {
+        "icon": "gauge",
+        "title": "最高 10Gbps，BGP + IPLC + IEPL 专线",
+        "badge": "高速"
+      },
+      {
+        "icon": "house",
+        "title": "家宽落地，线路质量高，速度快",
+        "badge": "家宽"
+      }
+    ],
+    "badges": [
+      "家宽",
+      "高速",
       "中转"
     ],
     "regions": [
       "hk",
       "jp",
       "sg",
-      "kr",
       "us",
       "gb",
       "my",
+      "mo",
+      "kr",
+      "id",
+      "ph",
       "th",
-      "ca",
-      "ru",
+      "vn",
+      "kh",
+      "la",
+      "mm",
+      "mn",
+      "bd",
+      "pk",
+      "np",
+      "in",
+      "kz",
+      "kg",
+      "tj",
+      "uz",
+      "az",
+      "lb",
+      "il",
+      "ae",
+      "bh",
       "sa",
+      "tr",
+      "au",
+      "nz",
+      "aq",
+      "gl",
+      "ca",
+      "mx",
+      "ar",
+      "bo",
+      "br",
+      "cl",
+      "co",
+      "ec",
+      "gf",
+      "hn",
+      "pe",
+      "uy",
+      "at",
+      "be",
+      "bg",
+      "ch",
+      "cz",
+      "de",
+      "dk",
+      "ee",
+      "es",
+      "fi",
       "fr",
-      "ph"
+      "gr",
+      "hu",
+      "ie",
+      "is",
+      "it",
+      "lt",
+      "lu",
+      "lv",
+      "md",
+      "mk",
+      "mt",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "rs",
+      "ru",
+      "se",
+      "si",
+      "sk",
+      "ua",
+      "eg",
+      "ke",
+      "ng",
+      "za",
+      "ao",
+      "dz",
+      "et"
     ],
-    "logo": "cutecloud.svg"
+    "logo": "mesl.svg"
+  },
+  {
+    "name": "赔钱机场",
+    "displayName": "赔钱机场",
+    "url": "https://xn--cp3a08l.com/register?code=shgKW2Jh&cover=sfw",
+    "billing": [
+      {
+        "type": "monthly",
+        "label": "5.99/1T",
+        "price": 5.99,
+        "traffic": "1T"
+      },
+      {
+        "type": "traffic",
+        "label": "18.9/1T",
+        "price": 18.9,
+        "traffic": "1T"
+      }
+    ],
+    "features": [
+      {
+        "icon": "gauge",
+        "title": "多线高速，晚高峰依旧稳",
+        "badge": "高速"
+      },
+      {
+        "icon": "badge-percent",
+        "title": "同价位流量更多",
+        "badge": "性价比"
+      },
+      {
+        "icon": "database",
+        "title": "大流量套餐，重度使用不心疼",
+        "badge": "大流量"
+      }
+    ],
+    "badges": [
+      "性价比最高",
+      "高速",
+      "大流量"
+    ],
+    "regions": [
+      "hk",
+      "jp",
+      "sg",
+      "us"
+    ],
+    "logo": "peiqian.png"
   },
   {
     "name": "TAG",
     "displayName": "TAG",
     "url": "https://user.tagss14.pro/#/auth/XINSboxW",
-    "summary": "支持家宽和蜂窝网络等节点，IP 纯净",
     "billing": [
       {
         "type": "monthly",
@@ -252,7 +426,7 @@
       },
       {
         "icon": "fingerprint",
-        "title": "IP 质量高，风控场景更友好",
+        "title": "家宽落地，原生纯净 IP，风控友好",
         "badge": "纯净IP"
       }
     ],
@@ -494,160 +668,6 @@
     "logo": "tag.png"
   },
   {
-    "name": "CokeCloud",
-    "displayName": "𝘾𝙤𝙠𝙚𝘾𝙡𝙤𝙪𝙙 可乐云",
-    "url": "https://cokecloud.cyou/#/register?code=wvIsDmnG",
-    "billing": [
-      {
-        "type": "monthly",
-        "label": "9.9/300G",
-        "price": 9.9,
-        "traffic": "300G"
-      },
-      {
-        "type": "yearly",
-        "label": "206.9/年",
-        "price": 206.9,
-        "traffic": "100G/月"
-      }
-    ],
-    "features": [
-      {
-        "icon": "gauge",
-        "title": "多线高速，晚高峰依旧稳",
-        "badge": "高速"
-      },
-      {
-        "icon": "badge-percent",
-        "title": "同价位流量更多",
-        "badge": "性价比"
-      },
-      {
-        "icon": "server",
-        "title": "BGP 多线接入",
-        "badge": "BPG"
-      }
-    ],
-    "badges": [
-      "高速",
-      "性价比高",
-      "BPG",
-      "大流量"
-    ],
-    "regions": [
-      "hk",
-      "sg",
-      "jp",
-      "us",
-      "kr",
-      "my",
-      "ph",
-      "id",
-      "tr",
-      "th",
-      "vn",
-      "au",
-      "in",
-      "gb"
-    ],
-    "logo": "cokecloud.png"
-  },
-  {
-    "name": "赔钱机场",
-    "displayName": "赔钱机场",
-    "url": "https://xn--cp3a08l.com/register?code=shgKW2Jh&cover=sfw",
-    "billing": [
-      {
-        "type": "monthly",
-        "label": "5.99/1T",
-        "price": 5.99,
-        "traffic": "1T"
-      },
-      {
-        "type": "traffic",
-        "label": "18.9/1T",
-        "price": 18.9,
-        "traffic": "1T"
-      }
-    ],
-    "features": [
-      {
-        "icon": "gauge",
-        "title": "多线高速，晚高峰依旧稳",
-        "badge": "高速"
-      },
-      {
-        "icon": "badge-percent",
-        "title": "同价位流量更多",
-        "badge": "性价比"
-      },
-      {
-        "icon": "database",
-        "title": "大流量套餐，重度使用不心疼",
-        "badge": "大流量"
-      }
-    ],
-    "badges": [
-      "性价比最高",
-      "高速",
-      "大流量"
-    ],
-    "regions": [
-      "hk",
-      "jp",
-      "sg",
-      "us"
-    ],
-    "logo": "peiqian.png"
-  },
-  {
-    "name": "魔戒",
-    "displayName": "魔戒",
-    "url": "https://mojie.kim/register?aff=r3JESYAG",
-    "billing": [
-      {
-        "type": "traffic",
-        "label": "19.9/130G",
-        "price": 19.9,
-        "traffic": "130G"
-      }
-    ],
-    "features": [
-      {
-        "icon": "gauge",
-        "title": "多线高速，晚高峰依旧稳",
-        "badge": "高速"
-      },
-      {
-        "icon": "shield-check",
-        "title": "长期在线，故障恢复快",
-        "badge": "稳定"
-      }
-    ],
-    "badges": [
-      "高速",
-      "稳定"
-    ],
-    "regions": [
-      "kr",
-      "jp",
-      "sg",
-      "hk",
-      "in",
-      "us",
-      "ca",
-      "fr",
-      "de",
-      "gb",
-      "vn",
-      "ru",
-      "ua",
-      "tr",
-      "ng"
-    ],
-    "logo": "mojie.ico"
-  },
-  {
     "name": "XSUS",
     "displayName": "XSUS",
     "url": "https://xsus.cloud/register?code=9usLmdvb",
@@ -668,13 +688,13 @@
     "features": [
       {
         "icon": "cable",
-        "title": "IEPL 跨境专线，全平台 AI 解锁",
+        "title": "IEPL 跨境专线，线路质量高",
         "badge": "跨境专线"
       },
       {
-        "icon": "clapperboard",
-        "title": "流媒体全解锁：Netflix、Disney+",
-        "badge": "流媒体"
+        "icon": "gauge",
+        "title": "速度快，晚高峰依旧稳",
+        "badge": "高速"
       },
       {
         "icon": "server",
@@ -722,41 +742,63 @@
     "logo": "xsus.png"
   },
   {
-    "name": "一元机场",
-    "displayName": "一元机场",
-    "url": "https://vgvg.vg/#/register?code=68cxypJo",
+    "name": "CuteCloud",
+    "displayName": "CuteCloud 最萌の云",
+    "url": "https://www.cutecloud.net/#/register?code=WUHcCLFn",
     "billing": [
       {
-        "type": "yearly",
-        "label": "12/年",
-        "price": 12,
+        "type": "monthly",
+        "label": "10/100G",
+        "price": 10,
         "traffic": "100G"
+      },
+      {
+        "type": "traffic",
+        "label": "66/300G",
+        "price": 66,
+        "traffic": "300G"
       }
     ],
     "features": [
       {
-        "icon": "badge-percent",
-        "title": "年付 12 元起，同价位流量更多",
-        "badge": "性价比"
+        "icon": "fingerprint",
+        "title": "原生纯净 IP，风控友好",
+        "badge": "纯净IP"
+      },
+      {
+        "icon": "gauge",
+        "title": "直连入口，多线高速，延迟更低",
+        "badge": "高速"
+      },
+      {
+        "icon": "shield-check",
+        "title": "长期在线，故障恢复快",
+        "badge": "稳定"
       }
     ],
     "badges": [
-      "性价比高"
+      "纯净IP",
+      "高速",
+      "稳定",
+      "直连",
+      "中转"
     ],
     "regions": [
-      "us",
-      "ca",
       "hk",
+      "jp",
       "sg",
-      "vn",
-      "ie",
-      "ua",
+      "kr",
+      "us",
+      "gb",
+      "my",
+      "th",
+      "ca",
       "ru",
-      "ch",
-      "nl",
-      "de"
+      "sa",
+      "fr",
+      "ph"
     ],
-    "logo": "yiyuan.png"
+    "logo": "cutecloud.svg"
   },
   {
     "name": "SpeedCat",
@@ -808,5 +850,52 @@
       "ar"
     ],
     "logo": "speedcat.png"
+  },
+  {
+    "name": "一元机场",
+    "displayName": "一元机场",
+    "url": "https://vgvg.vg/#/register?code=68cxypJo",
+    "billing": [
+      {
+        "type": "yearly",
+        "label": "12/年",
+        "price": 12,
+        "traffic": "100G"
+      }
+    ],
+    "features": [
+      {
+        "icon": "badge-percent",
+        "title": "年付 12 元起",
+        "badge": "性价比"
+      },
+      {
+        "icon": "database",
+        "title": "同价位流量更多",
+        "badge": "性价比"
+      },
+      {
+        "icon": "network",
+        "title": "支持多个国家节点",
+        "badge": "覆盖广"
+      }
+    ],
+    "badges": [
+      "性价比高"
+    ],
+    "regions": [
+      "us",
+      "ca",
+      "hk",
+      "sg",
+      "vn",
+      "ie",
+      "ua",
+      "ru",
+      "ch",
+      "nl",
+      "de"
+    ],
+    "logo": "yiyuan.png"
   }
 ]

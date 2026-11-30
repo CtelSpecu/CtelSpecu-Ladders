@@ -82,8 +82,9 @@ export interface ProviderForBilling extends Provider {
  * 各计费方式下的展示顺序（机场 name）。未列出的排在后面并保持 JSON 顺序。
  */
 const BILLING_ORDER: Partial<Record<BillingType, string[]>> = {
-  traffic: ['CuteCloud', 'XSUS', '赔钱机场', '魔戒'],
-  yearly: ['Mikasa', 'SpeedCat', 'CokeCloud', 'TAG', '一元机场'],
+  monthly: ['Mikasa', 'CokeCloud', 'Mesl', '赔钱机场', 'TAG', 'XSUS', 'CuteCloud', 'SpeedCat'],
+  traffic: ['CuteCloud', 'XSUS', '赔钱机场'],
+  yearly: ['Mesl', 'Mikasa', 'CokeCloud', 'TAG', 'SpeedCat', '一元机场'],
 }
 
 /** 按计费方式筛选机场，并把该方式下的最低价一并带出。 */
