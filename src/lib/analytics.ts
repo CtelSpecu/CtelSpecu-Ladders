@@ -42,7 +42,7 @@ function shouldTrack() {
 
 export function initAnalytics() {
   if (!shouldTrack()) return
-  if (document.querySelector('script[data-website-id]')) return
+  if (document.querySelector(`script[src="${UMAMI_SRC}"]`)) return
 
   const script = document.createElement('script')
   script.defer = true
